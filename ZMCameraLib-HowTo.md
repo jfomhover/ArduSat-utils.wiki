@@ -28,3 +28,7 @@ Here is a list of possible cameras, the their status regarding testing with the 
 * DFRobot's [0.3M pixel serial JPEG camera module](http://www.dfrobot.com/wiki/index.php/0.3M_pixel_serial_JPEG_camera_module_%EF%BC%88SKU%EF%BC%9ASEN0099%EF%BC%89) : working !
 * SI-CUBE's [C439 Serial Jpeg Camera Module](http://www.si-cube.com/Products/cctvequipment/24/) : should be ok, untested
 * Adafruit's [TTL Serial JPEG Camera with NTSC Video](http://www.adafruit.com/products/397#Downloads) : seems to rely on a different protocol
+
+### Wiring
+
+(in construction)
