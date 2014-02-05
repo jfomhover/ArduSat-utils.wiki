@@ -1,6 +1,10 @@
 ### Purpose of the library
 
-The ZMCameraLib...
+The ZMCameraLib is letting you interact with a serial jpeg camera from an Arduino. You can use this library with cameras of the "ZM" family (I noticed several of these cameras had the same protocol). The sketches in the library let you :
+* say "hello" to the camera to check communication
+* change the default baudrate
+* change the camera ID
+* ask for a snapshot and download the jpeg image for storing it to a SD file
 
 ### Limits you should know before considering using serial jpeg cameras with Arduino
 
