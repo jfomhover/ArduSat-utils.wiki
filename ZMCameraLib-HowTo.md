@@ -29,6 +29,12 @@ Here is a list of possible cameras, the their status regarding testing with the 
 * SI-CUBE's [C439 Serial Jpeg Camera Module](http://www.si-cube.com/Products/cctvequipment/24/) : should be ok, untested
 * Adafruit's [TTL Serial JPEG Camera with NTSC Video](http://www.adafruit.com/products/397#Downloads) : seems to rely on a different protocol
 
-### Wiring
+### Determining your camera configuration (RS232/TTL and default baudrate)
+
+Sometimes, even if the specifications displayed online seem complete, the only moment when you'll KNOW if your camera is based on RS232 or TTL is by looking at the antistatic package it is wrapped in on the day of delivery. As observed in two examples below (and can maybe be extended to other suppliers), the indication lies on a little sticker (see below) in which you'll find the voltage (V[...]), the default baudrate setup in factory (B[...]) or the protocol (C[...]).
+
+![indications on communication protocol](https://github.com/jfomhover/ArduSat-utils/blob/master/docs/images/finding_rs232_ttl.png?raw=true)
+
+*** Wiring
 
 (in construction)
