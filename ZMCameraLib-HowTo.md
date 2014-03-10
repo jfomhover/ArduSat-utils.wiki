@@ -26,7 +26,7 @@ The library should theoretically work with the C439 because the datasheet/protoc
 
 Here is a list of possible cameras, the their status regarding testing with the ZMCameraLib :
 * DFRobot's [0.3M pixel serial JPEG camera module](http://www.dfrobot.com/wiki/index.php/0.3M_pixel_serial_JPEG_camera_module_%EF%BC%88SKU%EF%BC%9ASEN0099%EF%BC%89) : working !
-* SI-CUBE's [C439 Serial Jpeg Camera Module](http://www.si-cube.com/Products/cctvequipment/24/) : should be ok, untested
+* SI-CUBE's [C439 Serial Jpeg Camera Module](http://www.si-cube.com/Products/cctvequipment/24/) : is working very partially, no command available (see point below)
 * Adafruit's [TTL Serial JPEG Camera with NTSC Video](http://www.adafruit.com/products/397#Downloads) : seems to rely on a different protocol
 
 ### Determining your camera configuration (RS232/TTL and default baudrate)
@@ -34,6 +34,24 @@ Here is a list of possible cameras, the their status regarding testing with the 
 Sometimes, even if the specifications displayed online seem complete, the only moment when you'll KNOW if your camera is based on RS232 or TTL is by looking at the antistatic package it is wrapped in on the day of delivery. As observed in two examples below (and can maybe be extended to other suppliers), the indication lies on a little sticker (see below) in which you'll find the voltage (V[...]), the default baudrate setup in factory (B[...]) or the protocol (C[...]).
 
 ![indications on communication protocol](https://github.com/jfomhover/ArduSat-utils/blob/master/docs/images/finding_rs232_ttl.png?raw=true)
+
+### Status of the ArduSat Kit Camera ( SI-CUBE's C439 )
+
+**Mar. 10, 2014** - The Camera responds to the HelloCamera sketch, the following way :
+
+```
+SEND[hex]:	5A 5A 5A 5A 5A 5A 5A 5A 5A 5A 5A 5A 5A 5A 5A 5A
+SEND[hex]:	4D 4D 4D 4D 4D 4D 4D 4D 4D 4D 4D 4D 4D 4D 4D 4D
+SEND[hex]:	
+SEND[asc]:	ZZZZZZZZZZZZZZZZMMMMMMMMMMMMMMMM
+SEND[hex]:	5A 4D 03 5A 23 
+SEND[asc]:	ZM Z#
+CAM[hex]:	5A 4D 31 33 30 56 36 2E 30 2E 34 2C 70 72 6F 5F 
+CAM[hex]:	31 2C 73 65 6E 5F 30 5F 30 
+CAM[asc]:	ZM130V6.0.4,pro_1,sen_0_0
+```
+
+Any other command fails to respond.
 
 *** Wiring
 
