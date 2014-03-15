@@ -26,7 +26,7 @@ The library should theoretically work with the C439 because the datasheet/protoc
 
 Here is a list of possible cameras, the their status regarding testing with the ZMCameraLib :
 * DFRobot's [0.3M pixel serial JPEG camera module](http://www.dfrobot.com/wiki/index.php/0.3M_pixel_serial_JPEG_camera_module_%EF%BC%88SKU%EF%BC%9ASEN0099%EF%BC%89) : working !
-* SI-CUBE's [C439 Serial Jpeg Camera Module](http://www.si-cube.com/Products/cctvequipment/24/) : is working very partially, no command available (see point below)
+* SI-CUBE's [C439 Serial Jpeg Camera Module](http://www.si-cube.com/Products/cctvequipment/24/) : working !
 * Adafruit's [TTL Serial JPEG Camera with NTSC Video](http://www.adafruit.com/products/397#Downloads) : seems to rely on a different protocol
 
 ### Determining your camera configuration (RS232/TTL and default baudrate)
@@ -51,7 +51,7 @@ CAM[hex]:	31 2C 73 65 6E 5F 30 5F 30
 CAM[asc]:	ZM130V6.0.4,pro_1,sen_0_0
 ```
 
-Any other command fails to respond.
+But to execute other kind of commands, you HAVE TO specify the correct ID of the camera (0x00 by default ?), or the command will fail.
 
 *** Wiring
 
