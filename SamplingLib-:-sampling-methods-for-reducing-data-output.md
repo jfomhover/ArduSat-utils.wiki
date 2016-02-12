@@ -13,7 +13,7 @@ More specifically, we would define this task as :
 
 In our case, we have chosen to use **linear approximation**, as illustrated on the figure below. That means that starting from a time serie (ORIG), we are able to extract a smaller set of points (SAMPLED) such as, by using linear interpolation between these points, the curve obtained remains within a margin EPSILON (represented by ERR- and ERR+) from the original points.
 
-![Sampling illustrated](https://raw2.github.com/jfomhover/ArduSat-utils/master/docs/images/Sampling-illustration.png)
+![Sampling illustrated](https://raw.githubusercontent.com/jfomhover/ArduSat-utils/master/docs/images/Sampling-illustration.png)
 _Figure 1 : original data serie (ORIG), sampled data points (SAMPLED) and error margins ERR- / ERR+_
 
 ### Strategies for sampling data
@@ -63,7 +63,7 @@ We are in the situation in which we consider that the previously remembered data
 Consider the situation on figure 2. We can safely assume that this EPSILON' would be the sum of EPSILON and the error between B and its linear approximation B' on the axis A to C.
 
 
-![OnlineSumSampling illustrated](https://raw2.github.com/jfomhover/ArduSat-utils/master/docs/images/onlinesumsampling-figure.png)
+![OnlineSumSampling illustrated](https://raw.githubusercontent.com/jfomhover/ArduSat-utils/master/docs/images/onlinesumsampling-figure.png)
 
 _Figure 2 : illustration of the OnlineSumSampling algorithm_
 
